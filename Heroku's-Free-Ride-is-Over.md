@@ -48,3 +48,9 @@ In terms of the simplicity of deploying and running the above suite, I know I co
 
 Fly.io has got my attention as _something to try_, at least to see how simple it _appears_ via their web interface...
 
+## Additional Learning
+
+- Fly.io will still require me to use [Github Actions](https://fly.io/docs/app-guides/continuous-deployment-with-github-actions/) for deployment if I want things to be automated
+- I'm getting a bit weary of this fly.io platform 
+- GCP Cloud Run has a [Github Action](https://github.com/google-github-actions/deploy-cloudrun) available
+
