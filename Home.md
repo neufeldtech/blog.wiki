@@ -1,5 +1,5 @@
 # About
 
-## Blob Posts
+## Blog Posts
 
 - Heroku's Free Ride is Over
