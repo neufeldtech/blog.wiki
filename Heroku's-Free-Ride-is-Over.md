@@ -1,5 +1,3 @@
-# Heroku's Free Ride is Over
-
 As of November 28, 2022, Heroku will be discontinuing free-as-in-beer plans for web apps and databases. This has been where I've been hosting the [secretmessage.xyz](https://secretmessage.xyz) backend for several years now.
 
 I need to make some decisions about what to do before the cutoff date, or face downtime for my application. What follows here is the live stream of consciousness of these decisions and the migration path... seriously, I'm writing this on the fly. Here we go.
