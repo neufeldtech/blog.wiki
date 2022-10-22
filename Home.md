@@ -1,3 +1,3 @@
 # About
 
-Hey, you found my thing.
+Hey, you found me.
