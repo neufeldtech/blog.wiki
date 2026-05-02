@@ -18,3 +18,4 @@ In no particular order....
 - Wisdom
 - Trust
 - Creativity
+- Respect
