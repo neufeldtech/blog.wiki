@@ -19,3 +19,4 @@ In no particular order....
 - Trust
 - Creativity
 - Respect
+- Humility
